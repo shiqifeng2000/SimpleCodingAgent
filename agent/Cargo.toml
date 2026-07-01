@@ -1,0 +1,92 @@
+[package]
+name = "agent"
+version = "3.2.0"
+edition = "2024"
+
+[lib]
+name = "agent"
+path = "src/lib.rs"
+
+[dependencies]
+mcp_client = { path = "../mcp_client" }
+proc-macro = { path = "../proc-macro" }
+async-openai = { version = "0.29.1", path = "../crates/async-openai" }
+# async-openai = { version = "0.29.1", path = "../crates/async-openai", features = [
+#     "tracking",
+# ] }
+common = { path = "../common" }
+
+log = { workspace = true }
+log4rs = { workspace = true }
+tokio = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+lazy_static = { workspace = true }
+dotenv = { workspace = true }
+chrono = { workspace = true }
+sysinfo = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+schemars = { workspace = true }
+glob = { workspace = true }
+regex = { workspace = true }
+globset = { workspace = true }
+walkdir = { workspace = true }
+reqwest = { workspace = true }
+futures = { workspace = true }
+html2text = { workspace = true }
+tokio-util = { workspace = true }
+rmcp = { workspace = true }
+rand = { workspace = true }
+sys-locale = { workspace = true }
+json5 = { workspace = true }
+actix-web = { workspace = true }
+actix-files = { workspace = true }
+actix = { workspace = true }
+actix-ws = { workspace = true }
+actix-cors = { workspace = true }
+uuid = { workspace = true }
+clap = { workspace = true }
+ansi_term = { workspace = true }
+kodegen_utils = { workspace = true }
+textdistance = { workspace = true }
+# similar = { workspace = true }
+# memchr = { workspace = true }
+git2 = { workspace = true }
+rayon = { workspace = true }
+tera = { workspace = true }
+async-trait = { workspace = true }
+petgraph = { workspace = true }
+strum = { workspace = true }
+# rayon = { workspace = true }
+# ratatui = { workspace = true }
+
+
+[target.'cfg(not(target_os = "windows"))'.dependencies]
+nix = { version = "0.30", features = ["signal"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.62", features = [
+    "Win32",
+    "Win32_System",
+    "Win32_System_JobObjects",
+    "Win32_Security",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+env_logger = "0.11"
+
+[build-dependencies]
+vergen = { workspace = true }
+[target.'cfg(target_os = "windows")'.build-dependencies]
+chrono = { workspace = true }
+winres = "0.1"
+
+[[bin]]
+name = "jiabro"
+path = "./src/cli.rs"
+
+[features]
+default = ["tracking"]
+tracking = ["async-openai/tracking"]

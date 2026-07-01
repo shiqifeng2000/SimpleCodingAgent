@@ -1,0 +1,24 @@
+[Rolling] 2026-01-06T09:32:08.557039608+00:00 - DEBUG - jiabro - Start work event listening thread 
+[Rolling] 2026-01-06T09:32:42.964169335+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964358215+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964442224+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964515256+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964594373+00:00 - DEBUG - globset - built glob set; 1 literals, 1 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964669396+00:00 - DEBUG - globset - built glob set; 1 literals, 1 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964743595+00:00 - DEBUG - globset - built glob set; 1 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964819161+00:00 - DEBUG - globset - built glob set; 1 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964897646+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.964971899+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965045222+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965128301+00:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965208618+00:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 3 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965280936+00:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 3 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965357283+00:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 2 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965422609+00:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 2 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.965585929+00:00 - DEBUG - globset - built glob set; 17 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[Rolling] 2026-01-06T09:32:42.966627938+00:00 - DEBUG - reqwest::connect - starting new connection: https://tpsp.boe.com/
+[Rolling] 2026-01-06T09:32:43.022959453+00:00 - DEBUG - hyper_util::client::legacy::connect::http - connecting to 220.178.77.118:443
+[Rolling] 2026-01-06T09:32:43.082355948+00:00 - DEBUG - hyper_util::client::legacy::connect::http - connected to 220.178.77.118:443
+[Rolling] 2026-01-06T09:32:44.650161312+00:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[Rolling] 2026-01-06T09:32:44.650349581+00:00 - DEBUG - agent::work - Quitting chain_work_pool bf12f47b-5c53-4470-b89b-b1b09f68c0c6 from "No more jobs to receive"
+[Rolling] 2026-01-06T09:32:44.650686500+00:00 - DEBUG - agent::work - Quitting start_task bf12f47b-5c53-4470-b89b-b1b09f68c0c6 from stop

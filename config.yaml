@@ -1,0 +1,43 @@
+
+agent:
+  name: JiaBro
+  toolcall_timeout: 300000
+  confirm_timeout: 5000
+  port: 8081
+
+path:
+  roaming: .jiabro
+  gitstore: .gitstore
+  memstore: .memstore
+  uploader: .tmp
+  static_path: ./static
+  preference: .preference/config.yaml
+  mcp_config: 
+
+llm:
+  openai_base_url: https://tpsp.boe.com/tpsp-dev/aioa/stream/aicode-sit/aiCode/openai
+  openai_api_key: sk-77355805e0e845439f6b340b485fc1e4
+  # openai_model: /Qwen-Code/
+  openai_model: deepseekV3.2
+  plan_model: /GLM4
+  max_token: 32768
+  max_messages: 1000
+  continuration: 让我,咱们一起,我们来,我们一起,我们需要,我们要,我们应该,我们得,不如我们,要不我们,我将,我来,我能,我应该,我需要
+
+workflow: dag.yaml
+
+prompts:
+  text: 
+    system_prompt:
+    assist_confirm_prompt:
+    summary_chat_prompt:
+    whotospeak_prompt:
+  template: 
+    user_env_prompt:
+    webfetch_prompt:
+    summary_tool_prompt:
+    summary_shell_prompt:
+    correct_unescape_prompt:
+    correct_param_prompt:
+    error_salvation_prompt:
+

@@ -1,0 +1,74 @@
+[DEBUG] 2026-03-19T13:39:06.714794659+08:00 - DEBUG - debug - 📡 ws received: {"type":"start_task","content":{"request":"你好"}}
+[DEBUG] 2026-03-19T13:39:10.973253865+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:10.973289661+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:10.973879194+08:00 - DEBUG - debug - 🛠️ tool list_directory result: /data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/
+├───test2.json
+├───test.json
+├───.gitignore
+├───AppAo.java
+├───.git/
+    └───...
+├───renamed_dir/
+│   └───newfile
+├───index.vue
+├───test1.json
+└───newdir/
+    └───newfile
+[DEBUG] 2026-03-19T13:39:10.974135126+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"a94282ca220a426087f9e0ba99bbeb5f","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_3eb14d3dee0b494f8676cbe8","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:14.663020980+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:14.663120990+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:14.665818975+08:00 - DEBUG - debug - 🛠️ tool list_directory result: /data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/
+├───test2.json
+├───test.json
+├───.gitignore
+├───AppAo.java
+├───.git/
+    └───...
+├───renamed_dir/
+│   └───newfile
+├───index.vue
+├───test1.json
+└───newdir/
+    └───newfile
+[DEBUG] 2026-03-19T13:39:14.666472632+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"8d131e3d72be47dd8d8a8a67ea5ec8a3","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_a0fae1d343674d4cbd45f122","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:19.311641636+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:19.311747633+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:19.315612103+08:00 - DEBUG - debug - 🛠️ tool list_directory result: /data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/
+├───test2.json
+├───test.json
+├───.gitignore
+├───AppAo.java
+├───.git/
+    └───...
+├───renamed_dir/
+│   └───newfile
+├───index.vue
+├───test1.json
+└───newdir/
+    └───newfile
+[DEBUG] 2026-03-19T13:39:19.316383796+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"12307f1762804c428fcd3a6ad29a0f8e","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_be8e64766f624a58a5180a78","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:19.767868895+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:19.767998581+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:19.772983893+08:00 - DEBUG - debug - 🛠️ tool list_directory result: /data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/
+├───test2.json
+├───test.json
+├───.gitignore
+├───AppAo.java
+├───.git/
+    └───...
+├───renamed_dir/
+│   └───newfile
+├───index.vue
+├───test1.json
+└───newdir/
+    └───newfile
+[DEBUG] 2026-03-19T13:39:19.773675110+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"12307f1762804c428fcd3a6ad29a0f8e","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_51a22afe9ea642309c506a06","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:23.931974228+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:23.932079956+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:23.939231986+08:00 - DEBUG - debug - ❌ error: Task baec720b-738f-497b-b420-006125802a82 runner shutdown, retrying
+[DEBUG] 2026-03-19T13:39:23.959446599+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"28247f96167c49788dd8e04cd143f807","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_28d65ee2a20f41b4b73f33cd","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:29.034149483+08:00 - DEBUG - debug - 🛠️ auto approve list_directory
+[DEBUG] 2026-03-19T13:39:29.034247340+08:00 - DEBUG - debug - 🛠️ invoking list_directory
+[DEBUG] 2026-03-19T13:39:29.040181303+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"toolcall_end","content":{"id":"47e93e915af24e349bd9c2d2b79a52f9","tid":"baec720b-738f-497b-b420-006125802a82","tool_id":"call_9b35a9dddef343059561eec2","text":"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile","commit":null}}
+[DEBUG] 2026-03-19T13:39:29.051072314+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"task_stop","content":"baec720b-738f-497b-b420-006125802a82"}
+[DEBUG] 2026-03-19T13:39:33.407690347+08:00 - DEBUG - debug - 📡 ws sending: {"id":"1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0","type":"usage","content":{"tid":"baec720b-738f-497b-b420-006125802a82","usage":{"prompt_tokens":5283,"completion_tokens":258,"total_tokens":5541}}}

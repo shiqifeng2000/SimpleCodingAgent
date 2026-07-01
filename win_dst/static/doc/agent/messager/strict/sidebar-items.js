@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["FileChangeType"],"fn":["commit_all_repo_changes","commit_merging_changes","commit_strict_changes","get_all_file_changes","is_worktree_locked"],"struct":["FileChange","GitMessageManager"]};

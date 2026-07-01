@@ -1,0 +1,9 @@
+(function() {
+    var implementors = Object.fromEntries([["agent",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/1.91.0/core/default/trait.Default.html\" title=\"trait core::default::Default\">Default</a> for <a class=\"struct\" href=\"agent/tools/shell/struct.RunShellCommandResult.html\" title=\"struct agent::tools::shell::RunShellCommandResult\">RunShellCommandResult</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/1.91.0/core/default/trait.Default.html\" title=\"trait core::default::Default\">Default</a> for <a class=\"struct\" href=\"agent/utils/struct.LangSpec.html\" title=\"struct agent::utils::LangSpec\">LangSpec</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/1.91.0/core/default/trait.Default.html\" title=\"trait core::default::Default\">Default</a> for <a class=\"struct\" href=\"agent/work/struct.MetaConfig.html\" title=\"struct agent::work::MetaConfig\">MetaConfig</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/1.91.0/core/default/trait.Default.html\" title=\"trait core::default::Default\">Default</a> for <a class=\"struct\" href=\"agent/work/struct.MetaConfigExtraBody.html\" title=\"struct agent::work::MetaConfigExtraBody\">MetaConfigExtraBody</a>"],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/1.91.0/core/default/trait.Default.html\" title=\"trait core::default::Default\">Default</a> for <a class=\"struct\" href=\"agent/work/struct.ToolState.html\" title=\"struct agent::work::ToolState\">ToolState</a>"]]]]);
+    if (window.register_implementors) {
+        window.register_implementors(implementors);
+    } else {
+        window.pending_implementors = implementors;
+    }
+})()
+//{"start":57,"fragment_lengths":[1459]}

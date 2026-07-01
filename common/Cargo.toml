@@ -1,0 +1,24 @@
+[package]
+name = "common"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+
+
+[dependencies]
+actix-web = { workspace = true }
+actix = { workspace = true }
+log4rs = { workspace = true }
+tokio = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+md5 = { workspace = true }
+log = { workspace = true }
+lazy_static = { workspace = true }
+rayon = { workspace = true }
+walkdir = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yaml = { workspace = true }
+chardetng = { workspace = true }
+encoding_rs = { workspace = true }

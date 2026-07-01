@@ -1,0 +1,90 @@
+[workspace]
+members = [
+    "agent",
+    "common",
+    "mcp_client",
+    "proc-macro",
+    "crates/async-openai",
+    # "async-openai-macros",
+]
+resolver = "2"
+
+[profile.dev]
+opt-level = 0
+
+[profile.bench]
+debug = true
+
+[workspace.package]
+rust-version = "1.85"
+
+[workspace.dependencies]
+log = "0.4"
+log4rs = "1.2.0"
+tokio = { version = "1.38.2", features = [
+    "net",
+    "io-util",
+    "io-std",
+    "macros",
+    "sync",
+    "rt-multi-thread",
+    "process",
+] }
+serde_json = "1.0"
+serde_yaml = "0.8"
+lazy_static = "1.5.0"
+dotenv = "0.15.0"
+chrono = { version = "^0.4.23", features = ["serde"] }
+sysinfo = "0.36"
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+schemars = "1.0"
+glob = "0.3"
+regex = "1.11"
+globset = "0.4"
+walkdir = "2.5"
+reqwest = "0.12"
+html2text = "0.15"
+tokio-util = "0.7"
+rmcp = { version = "0.8", features = [
+    "client",
+    "transport-child-process",
+    "transport-streamable-http-client",
+    "transport-streamable-http-client-reqwest",
+    "transport-sse-client",
+    "transport-sse-client-reqwest",
+] }
+rand = "0.9.1"
+sys-locale = "0.3"
+json5 = "0.4"
+actix-web = "4.3"
+actix = "0.13.0"
+actix-ws = "0.3"
+actix-files = "0.6"
+actix-cors = "0.6.4"
+uuid = { version = "1.18", features = ["v4"] }
+clap = { version = "4.2.4", features = ["derive"] }
+ansi_term = "0.12"
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
+md5 = "0.8"
+notify = "8.2"
+toml = "0.9"
+futures = { version = "^0.3.26", features = ["executor", "thread-pool"] }
+kodegen_utils = "0.8"
+textdistance = "1.1"
+# memchr = "2.1.1"
+
+git2 = "0.20"
+ratatui = "0.30"
+rayon = "1.8"
+async-trait = "0.1"
+petgraph = "0.8"
+tera = "1.20"
+vergen = { version = "8", features = ["build", "git", "gitcl"] }
+strum = { version = "0.28", features = ["derive"] }
+chardetng = "0.1"
+encoding_rs = "0.8"
+# zip = "7.2"
+# zip-extensions = "0.13"

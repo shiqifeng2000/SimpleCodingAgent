@@ -1,0 +1,87 @@
+[APP] 2026-03-19T13:38:57.072931750+08:00 - INFO - actix_server::builder - starting 12 workers
+[APP] 2026-03-19T13:38:57.073037480+08:00 - INFO - actix_server::server - Tokio runtime found; starting in existing Tokio runtime
+[APP] 2026-03-19T13:38:57.073052363+08:00 - INFO - actix_server::server - starting service: "actix-web-service-0.0.0.0:8081", workers: 12, listening on: 0.0.0.0:8081
+[APP] 2026-03-19T13:38:58.298811519+08:00 - INFO - actix_web::middleware::logger - 127.0.0.1 "GET /index.html HTTP/1.1" 200 6834 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" 0.000976
+[APP] 2026-03-19T13:38:58.351948357+08:00 - DEBUG - actix_web::middleware::logger - Error in response: BadStart('.')
+[APP] 2026-03-19T13:38:58.352084976+08:00 - INFO - actix_web::middleware::logger - 127.0.0.1 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 400 45 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" 0.000304
+[APP] 2026-03-19T13:39:05.924426090+08:00 - INFO - agent::work - Workspace initializing:
+roaming:</data/workspace/boe/JiaBroAgent/.jiabro>
+gitstore:</data/workspace/boe/JiaBroAgent/.jiabro/.gitstore>
+memstore:</data/workspace/boe/JiaBroAgent/.jiabro/.memstore>
+[APP] 2026-03-19T13:39:06.120735816+08:00 - INFO - agent::messager::strict - GitMessager initializing [A->B]=</data/workspace/rust_playground/temp/temp> into </data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968>
+[APP] 2026-03-19T13:39:06.120824237+08:00 - INFO - agent::messager::strict - GitMessager downloading [A->B]=</data/workspace/rust_playground/temp/temp> into </data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968>
+[APP] 2026-03-19T13:39:06.137472058+08:00 - INFO - agent::messager::strict - GitMessager initializing [B->C]=</data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968> into </data/workspace/rust_playground/temp/temp>
+[APP] 2026-03-19T13:39:06.141797430+08:00 - INFO - agent::messager::strict - long_term_memory is []
+[APP] 2026-03-19T13:39:06.714943654+08:00 - DEBUG - agent::work - flushing_memory
+[APP] 2026-03-19T13:39:06.715283043+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715329592+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715373440+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715414303+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715463503+08:00 - DEBUG - globset - built glob set; 1 literals, 1 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715503902+08:00 - DEBUG - globset - built glob set; 1 literals, 1 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715562414+08:00 - DEBUG - globset - built glob set; 1 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715616986+08:00 - DEBUG - globset - built glob set; 1 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715668813+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715710714+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 1 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715756635+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715803025+08:00 - DEBUG - globset - built glob set; 2 literals, 0 basenames, 0 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715848577+08:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 3 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715887587+08:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 3 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715924185+08:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 2 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.715955930+08:00 - DEBUG - globset - built glob set; 0 literals, 0 basenames, 2 extensions, 0 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[APP] 2026-03-19T13:39:06.716227843+08:00 - INFO - agent::messager::strict - GitMessager synchronizing [A->B] message context for 1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0
+[APP] 2026-03-19T13:39:06.743111031+08:00 - DEBUG - reqwest::connect - starting new connection: https://tpsp.boe.com/
+[APP] 2026-03-19T13:39:06.784482616+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connecting to 220.178.77.118:443
+[APP] 2026-03-19T13:39:06.837164192+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connected to 220.178.77.118:443
+[APP] 2026-03-19T13:39:10.973045540+08:00 - WARN - agent::work - stream finish_reason Some(ToolCalls) assist_input []
+[APP] 2026-03-19T13:39:10.973125656+08:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:10.973963635+08:00 - DEBUG - agent::work - Quitting chain_work_pool baec720b-738f-497b-b420-006125802a82 from "No more jobs to receive"
+[APP] 2026-03-19T13:39:10.974217429+08:00 - WARN - agent::work - work chain type_ 0 runner_responses [Assistant(ChatCompletionRequestAssistantMessage { content: None, refusal: None, name: None, audio: None, tool_calls: Some([ChatCompletionMessageToolCall { id: "call_3eb14d3dee0b494f8676cbe8", type: Function, function: FunctionCall { name: "list_directory", arguments: "{\"path\": \"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968\"}" } }]), function_call: None }), Tool(ChatCompletionRequestToolMessage { content: Text("/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile"), commit: None, tool_call_id: "call_3eb14d3dee0b494f8676cbe8" })] 
+[APP] 2026-03-19T13:39:10.980992314+08:00 - DEBUG - hyper_util::client::legacy::pool - reuse idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:14.662463972+08:00 - WARN - agent::work - stream finish_reason Some(ToolCalls) assist_input []
+[APP] 2026-03-19T13:39:14.662686023+08:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:14.666044248+08:00 - DEBUG - agent::work - Quitting chain_work_pool baec720b-738f-497b-b420-006125802a82 from "No more jobs to receive"
+[APP] 2026-03-19T13:39:14.666671006+08:00 - WARN - agent::work - work chain type_ 0 runner_responses [Assistant(ChatCompletionRequestAssistantMessage { content: None, refusal: None, name: None, audio: None, tool_calls: Some([ChatCompletionMessageToolCall { id: "call_a0fae1d343674d4cbd45f122", type: Function, function: FunctionCall { name: "list_directory", arguments: "{\"path\": \"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968\"}" } }]), function_call: None }), Tool(ChatCompletionRequestToolMessage { content: Text("/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile"), commit: None, tool_call_id: "call_a0fae1d343674d4cbd45f122" })] 
+[APP] 2026-03-19T13:39:14.674678025+08:00 - DEBUG - hyper_util::client::legacy::pool - reuse idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:19.767292096+08:00 - WARN - agent::work - stream finish_reason Some(ToolCalls) assist_input []
+[APP] 2026-03-19T13:39:19.767502935+08:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:19.773214832+08:00 - DEBUG - agent::work - Quitting chain_work_pool baec720b-738f-497b-b420-006125802a82 from "No more jobs to receive"
+[APP] 2026-03-19T13:39:19.773867474+08:00 - WARN - agent::work - work chain type_ 0 runner_responses [Assistant(ChatCompletionRequestAssistantMessage { content: None, refusal: None, name: None, audio: None, tool_calls: Some([ChatCompletionMessageToolCall { id: "call_be8e64766f624a58a5180a78", type: Function, function: FunctionCall { name: "list_directory", arguments: "{\"path\": \"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968\"}" } }, ChatCompletionMessageToolCall { id: "call_51a22afe9ea642309c506a06", type: Function, function: FunctionCall { name: "list_directory", arguments: "{\"path\": \"/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968\"}" } }]), function_call: None }), Tool(ChatCompletionRequestToolMessage { content: Text("/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile"), commit: None, tool_call_id: "call_be8e64766f624a58a5180a78" }), Tool(ChatCompletionRequestToolMessage { content: Text("/data/workspace/boe/JiaBroAgent/.jiabro/.gitstore/bf9af8193af1fef58c9a32c245953968/\n├───test2.json\n├───test.json\n├───.gitignore\n├───AppAo.java\n├───.git/\n    └───...\n├───renamed_dir/\n│   └───newfile\n├───index.vue\n├───test1.json\n└───newdir/\n    └───newfile"), commit: None, tool_call_id: "call_51a22afe9ea642309c506a06" })] 
+[APP] 2026-03-19T13:39:19.793270331+08:00 - DEBUG - hyper_util::client::legacy::pool - reuse idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:23.938452429+08:00 - DEBUG - agent::work - Quitting chain_work_pool baec720b-738f-497b-b420-006125802a82 from "too many similar tool output in recent 10 messages, maybe you are looping"
+[APP] 2026-03-19T13:39:23.939334868+08:00 - DEBUG - agent::work - Trying to rescue
+[APP] 2026-03-19T13:39:23.960213433+08:00 - DEBUG - reqwest::connect - starting new connection: https://tpsp.boe.com/
+[APP] 2026-03-19T13:39:24.000678046+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connecting to 220.178.77.118:443
+[APP] 2026-03-19T13:39:24.068782195+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connected to 220.178.77.118:443
+[APP] 2026-03-19T13:39:29.033649014+08:00 - WARN - agent::work - stream finish_reason Some(ToolCalls) assist_input []
+[APP] 2026-03-19T13:39:29.033843478+08:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:39:29.039774737+08:00 - DEBUG - agent::work - Quitting chain_work_pool baec720b-738f-497b-b420-006125802a82 from "too many similar tool output in recent 10 messages, maybe you are looping"
+[APP] 2026-03-19T13:39:29.040368154+08:00 - WARN - agent::work - work chain type_ -4 runner_responses [] 
+[APP] 2026-03-19T13:39:29.040842987+08:00 - DEBUG - agent::work - Quitting start_task baec720b-738f-497b-b420-006125802a82 from stop
+[APP] 2026-03-19T13:39:29.041248213+08:00 - INFO - agent::messager::strict - GitMessager summarizing message context for 1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0-baec720b-738f-497b-b420-006125802a82
+[APP] 2026-03-19T13:39:29.050847818+08:00 - DEBUG - reqwest::connect - starting new connection: https://tpsp.boe.com/
+[APP] 2026-03-19T13:39:29.077991367+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connecting to 220.178.77.118:443
+[APP] 2026-03-19T13:39:29.119683101+08:00 - DEBUG - hyper_util::client::legacy::connect::http - connected to 220.178.77.118:443
+[APP] 2026-03-19T13:39:33.407082733+08:00 - INFO - agent::messager::strict - GitMessager memorizing baec720b-738f-497b-b420-006125802a82 
+[APP] 2026-03-19T13:39:33.407596781+08:00 - DEBUG - hyper_util::client::legacy::pool - pooling idle connection for ("https", tpsp.boe.com)
+[APP] 2026-03-19T13:44:43.068229307+08:00 - DEBUG - agent::ws - Quitting websocket session 1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0 from timeout
+[APP] 2026-03-19T13:44:43.073481995+08:00 - INFO - agent::ws - Quitting session 1bda3976-a8ca-4b37-83a1-a0cc28eb1ea0 listening green thread
+[APP] 2026-03-19T13:44:45.064979499+08:00 - INFO - actix_web::middleware::logger - 127.0.0.1 "GET /ws?workspace=/data/workspace/rust_playground/temp/temp&lang=nodejs&mode=1&token=93a58740cfe843ad86d871d6b82c2840&custom_header=platform:VS%20Code,org:common,develop-version:3.1.1,ide-version:3.1.1,pVersion:VS%20Code%201.107.1,osVersion:Windows_NT%2010.0.19045 HTTP/1.1" 101 71212 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" 339.141212
+[APP] 2026-03-19T13:44:46.143453421+08:00 - DEBUG - agent::work - Quitting ActionManager state watchdog
+[APP] 2026-03-19T13:44:46.185525893+08:00 - DEBUG - mcp::client - Quitting mcp_watcher green thread
+[APP] 2026-03-19T13:44:46.185576154+08:00 - DEBUG - mcp::client - Quitting mcp_client green thread
+[APP] 2026-03-19T13:49:46.241645594+08:00 - INFO - actix_server::server - SIGINT received; starting forced shutdown
+[APP] 2026-03-19T13:49:46.242036272+08:00 - DEBUG - actix_server::accept - paused accepting connections on 0.0.0.0:8081
+[APP] 2026-03-19T13:49:46.242430213+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.242820844+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.243030460+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.243327554+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.243753205+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.244093083+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.244448674+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.244895201+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.245246548+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.245580222+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.245971287+08:00 - INFO - actix_server::worker - shutting down idle worker
+[APP] 2026-03-19T13:49:46.246193207+08:00 - INFO - actix_server::accept - accept thread stopped
+[APP] 2026-03-19T13:49:46.246415273+08:00 - INFO - actix_server::worker - shutting down idle worker

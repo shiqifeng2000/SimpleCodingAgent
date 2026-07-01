@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket Client Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        #output {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            min-height: 200px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        #userInput {
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            min-height: 20px;
+            min-width: 400px;
+        }
+
+        button {
+            padding: 8px 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>WebSocket Client</h1>
+    <h4>User Input</h4>
+    <input id="userInput" />
+    <br />
+    <h4>Operations</h4>
+    <div>
+        <button id="connectBtn">Connect to WebSocket</button>
+        <button id="sendBtn">Start Task</button>
+    </div>
+    <div id="output"></div>
+
+    <script>
+        const SERVER_URL = "ws://localhost:8081/ws?workspace=/data/workspace/rust_playground/temp/temp&lang=nodejs&mode=1&token=b3268484782e40078af905176970ac8b";
+        let socket;
+        const output = document.getElementById('output');
+        const connectBtn = document.getElementById('connectBtn');
+        const sendBtn = document.getElementById('sendBtn');
+        const userInput = document.getElementById('userInput');
+
+        function logMessage(message) {
+            const messageElement = document.createElement('div');
+            messageElement.textContent = message;
+            output.appendChild(messageElement);
+            output.scrollTop = output.scrollHeight;
+        }
+
+        connectBtn.addEventListener('click', () => {
+            if (socket && socket.readyState === WebSocket.OPEN) {
+                logMessage("Already connected to WebSocket");
+                return;
+            }
+
+            logMessage(`Connecting to WebSocket at ${SERVER_URL}...`);
+
+            socket = new WebSocket(SERVER_URL);
+
+            socket.onopen = function (e) {
+                logMessage("Connection established");
+                sendBtn.disabled = false;
+            };
+
+            socket.onmessage = function (event) {
+                if (typeof event.data === 'string') {
+                    logMessage(`Received text message: ${event.data}`);
+                } else if (event.data instanceof Blob) {
+                    logMessage(`Received binary data (${event.data.size} bytes)`);
+                }
+            };
+
+            socket.onclose = function (event) {
+                if (event.wasClean) {
+                    logMessage(`Connection closed cleanly, code=${event.code} reason=${event.reason}`);
+                } else {
+                    logMessage('Connection died');
+                }
+                sendBtn.disabled = true;
+            };
+
+            socket.onerror = function (error) {
+                logMessage(`Error: ${error.message}`);
+            };
+        });
+
+        sendBtn.addEventListener('click', () => {
+            if (!socket || socket.readyState !== WebSocket.OPEN) {
+                logMessage("Not connected to WebSocket");
+                return;
+            }
+
+            const startRequest = {
+                "type": "start_task",
+                "content": {
+                    "request": `${userInput.value ? userInput.value : "help me build a nodejs helloworld"}`
+                }
+            }
+
+            const message = JSON.stringify(startRequest);
+            socket.send(message);
+            logMessage(`Sent start request: ${message}`);
+        });
+    </script>
+</body>
+
+</html>

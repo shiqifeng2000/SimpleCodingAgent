@@ -1,0 +1,2 @@
+createSrcSidebar('[["agent",["",[["messager",[],["mod.rs","simple.rs","strict.rs"]],["tools",[["shell",[],["mod.rs","shell_linux.rs"]]],["mod.rs"]]],["http.rs","lib.rs","midware.rs","prompt.rs","routes.rs","utils.rs","work.rs","ws.rs"]]],["jiabro",["",[],["cli.rs"]]]]');
+//{"start":19,"fragment_lengths":[218,30]}

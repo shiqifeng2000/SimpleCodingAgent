@@ -1,0 +1,25 @@
+[package]
+name = "mcp_client"
+version = "0.1.0"
+edition = "2024"
+rust-version.workspace = true
+
+[lib]
+name = "mcp"
+path = "src/lib.rs"
+
+
+[dependencies]
+common = { path = "../common" }
+rmcp = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+serde_json = { workspace = true }
+serde = { workspace = true }
+toml = { workspace = true }
+notify = { workspace = true }
+md5 = { workspace = true }
+log = { workspace = true }
+futures = { workspace = true }
+regex = { workspace = true }
+lazy_static = { workspace = true }

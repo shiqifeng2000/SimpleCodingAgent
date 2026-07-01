@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["run_shell_command_format"],"mod":["shell_linux"],"struct":["RunShellCommandParam","RunShellCommandResult"]};

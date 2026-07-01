@@ -1,0 +1,88 @@
+workflow: jiabro_workflow
+
+nodes:
+  - name: start
+    role: user
+
+  - name: analysis
+    role: assistant
+
+  - name: plan
+    role: assistant
+
+  - name: act
+    role: user
+
+  - name: verify
+    role: assistant
+
+  - name: summary
+    role: assistant
+
+  - name: stop
+    role: user
+
+edges:
+  - from: start
+    to: analysis
+    condition: Always
+
+  - from: analysis
+    to: stop
+    condition: Fail
+
+  - from: analysis
+    to: stop
+    condition: Stop
+
+  - from: analysis
+    to: plan
+    condition: Success
+
+  - from: plan
+    to: act
+    condition: Success
+
+  - from: plan
+    to: stop
+    condition: Fail
+
+  - from: plan
+    to: stop
+    condition: Stop
+
+  - from: act
+    to: act
+    condition: Continue
+
+  - from: act
+    to: verify
+    condition: Success
+
+  - from: act
+    to: verify
+    condition: Fail
+
+  - from: act
+    to: stop
+    condition: Stop
+
+  - from: verify
+    to: plan
+    condition: Fail
+
+  - from: verify
+    to: act
+    condition: Continue
+
+  - from: verify
+    to: summary
+    condition: Success
+
+  - from: verify
+    to: stop
+    condition: Stop
+
+  - from: summary
+    to: stop
+    condition: Always
