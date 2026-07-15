@@ -1,7 +1,0 @@
-cargo:rustc-env=VERGEN_BUILD_DATE=2026-07-01
-cargo:rustc-env=VERGEN_GIT_SHA=5f00d1c6
-cargo:rerun-if-changed=/data/workspace/boe/JiaBroAgent/.git/HEAD
-cargo:rerun-if-changed=/data/workspace/boe/JiaBroAgent/.git/refs/heads/dev-workflow
-cargo:rerun-if-changed=build.rs
-cargo:rerun-if-env-changed=VERGEN_IDEMPOTENT
-cargo:rerun-if-env-changed=SOURCE_DATE_EPOCH
